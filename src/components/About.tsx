@@ -212,7 +212,7 @@ export default function About() {
                     <motion.a
                       whileHover={{ scale: 1.05, y: -2 }}
                       whileTap={{ scale: 0.98 }}
-                      href="#contact"
+                      href="https://drive.google.com/file/d/1tIv3bGifkSlREWyHhUgXCe17BTqpyGt1/view?usp=drive_link"
                       className="block w-full px-6 py-4 gold-button text-primary text-center font-bold rounded-xl"
                     >
                       Download Resume
