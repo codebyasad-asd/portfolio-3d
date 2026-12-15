@@ -19,8 +19,8 @@ export default function Navbar() {
 
   const handleDownloadResume = () => {
     const link = document.createElement('a');
-    link.href = '/Mohd_Asad_Resume.pdf';
-    link.download = 'Mohd_Asad_Resume.pdf';
+    link.href = '/mohd_asad_Resume.pdf';
+    link.download = 'mohd_asad_Resume.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
