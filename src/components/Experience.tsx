@@ -19,7 +19,7 @@ export default function Experience() {
         'Improved system security by 40%',
         'Conducted security audits for 5+ applications'
       ],
-      current: true,
+      current: false,
       icon: '🛡️',
       color: 'from-accent-blue to-accent-purple',
     },
