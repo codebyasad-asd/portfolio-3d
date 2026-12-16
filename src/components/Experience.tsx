@@ -10,7 +10,7 @@ export default function Experience() {
     {
       role: 'Cybersecurity Intern',
       company: 'Elevate Labs',
-      duration: 'Present',
+      duration: 'Nov2026',
       description:
         'Leading security initiatives, conducting vulnerability assessments, and implementing robust security protocols for enterprise applications.',
       skills: ['Network Security', 'Threat Analysis', 'Security Protocols', 'Penetration Testing'],
