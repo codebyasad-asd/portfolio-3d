@@ -13,7 +13,7 @@ export default function Footer() {
           className="text-center"
         >
           <p className="text-tertiary flex items-center justify-center gap-2">
-            Designed & Built with <Heart size={16} className="text-secondary" /> by{' '}
+            Designed & Built with <Heart size={16} className="text-secondary" /> by{'MOHD ASAD '}
             <span className="text-secondary font-semibold">Mohd Asad</span>
           </p>
           <p className="text-tertiary text-sm mt-2">© 2024 All rights reserved.</p>
